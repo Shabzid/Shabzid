@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shabzid 👋
 
-<!--
-**Shabzid/Shabzid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student at **North South University**, Bangladesh. I build AI video tools, web apps, and automation for small businesses.
 
-Here are some ideas to get you started:
+## What I work on
+- 🎬 AI product videos & social media ad creatives
+- 🤖 Chatbots and workflow automation
+- 💳 Fintech for Bangladesh (NorthPay — SoftPOS + Bangla QR merchant acceptance)
+- 🌐 Web apps and product design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+Python · JavaScript · C · PHP/MySQL · AI video & image tools · CapCut
+
+## Currently
+- Studying Computer Science & Engineering at NSU
+- Freelancing in AI video and social media design
+- Exploring CRM and automation products for local businesses
+
+📫 Reach me through GitHub or my Upwork profile.
